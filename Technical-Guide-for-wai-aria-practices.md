@@ -28,3 +28,6 @@
 - content-images
 * Jekyll build: In the wai-aria-practices repo, after the prebuild script has been run, Jekyll will build the site. When deploying to production, Jekyll build will be run by a WAI system.
 
+## Pipeline overview
+<img width="707" alt="Diagram" src="https://user-images.githubusercontent.com/2789098/172406136-4339710a-b18d-4d75-929e-0bf313f73228.png">
+
