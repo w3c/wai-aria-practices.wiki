@@ -5,7 +5,7 @@ This issue is being tracked in [wai-aria-practices#219: PRs triggered by aria-pr
 If there are breaking changes introduced to the `main` branch during the lifetime of a generated preview PR, there is a chance it may fail to build on subsequent updates because it does not include the changes required for it to operate as expected, which would be coming from main.
 ## How to fix
 
-This can be addressed in 2 ways:
+This can be addressed in 2 different ways:
 
 ### 1. Updating the generated PR branch and re-run the preview link update
 
