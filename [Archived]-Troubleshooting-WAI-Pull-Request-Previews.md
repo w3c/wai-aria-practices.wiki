@@ -1,5 +1,10 @@
 # Generated PRs falling out of sync
 
+> [!WARNING]  
+> The content on this page is outdated since [PR #504](https://github.com/w3c/wai-aria-practices/pull/504) was merged
+
+<details><summary>See outdated content</summary>
+
 This issue is being tracked in [wai-aria-practices#219: PRs triggered by aria-practices falling out of sync](https://github.com/w3c/wai-aria-practices/issues/219). The issue is the following:
 
 If there are breaking changes introduced to the `main` branch during the lifetime of a generated preview PR, there is a chance it may fail to build on subsequent updates because it does not include the changes required for it to operate as expected, which would be coming from main.
@@ -27,3 +32,4 @@ This can be addressed in 2 different ways:
 	1. Check the aria-practices pull request's `Checks` tab and select `Trigger PR update for WAI-APG site`. Re-run the job if you have the appropriate permissions to do so.
 	2. Pushing an actual commit or simply pushing an empty commit to the aria-practices pull request to trigger a rebuild with the following git command: `git commit --allow-empty -m "Trigger rebuild"`.
 3. Wait for the new build to complete and it will update the aria-practices top comment as before. Note that the preview link's url will now be different. Confirm that the expected changes are now present in the generated preview link.
+</details>
